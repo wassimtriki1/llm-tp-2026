@@ -1,0 +1,93 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 1548.17it/s]
+
+======================================================================
+SEED used: 42
+======================================================================
+
+======================================================================
+1. Greedy decoding (3 runs)
+======================================================================
+The future of artificial intelligence is uncertain.
+
+"We're not sure what the future will look like," said Dr. Michael S. Schoenfeld, a professor of computer science at the University of California, Berkeley. "But we're not
+All 3 runs identical: True
+
+======================================================================
+2. Sampling: temperature=0.7, top_k=50, top_p=0.95 (5 seeds)
+======================================================================
+SEED 1
+The future of artificial intelligence is up in the air, and the future of artificial intelligence is now about to change. For now, we're just waiting for the technology to be perfected so that we can take it to the next level.
+
+The
+----------------------------------------
+SEED 2
+The future of artificial intelligence is not clear, but that could change. The early progress of AI has been largely due to the ability to do some things fairly quickly, like calculate things, but the future is not clear. The early progress of AI has
+----------------------------------------
+SEED 3
+The future of artificial intelligence is bright and bright. The future of the Internet of Things, and the future of the future of the Internet of Things industry.
+
+The future of the Internet of Things, and the future of the Internet of Things industry
+----------------------------------------
+SEED 4
+The future of artificial intelligence is very, very bright. The future of artificial intelligence is very, very bright.
+
+
+So, you know, I have a question for you.
+
+
+MR. JOHNSON: And what about human-
+----------------------------------------
+SEED 5
+The future of artificial intelligence is uncertain. Although it has the potential to revolutionize the way we think, it may not be for good.
+
+Advertisement
+
+So what happens when artificial intelligence goes too far, and we get a good deal of
+----------------------------------------
+
+======================================================================
+3. Repetition penalty (same seed 1, same sampling parameters)
+======================================================================
+WITHOUT penalty:
+The future of artificial intelligence is up in the air, and the future of artificial intelligence is now about to change. For now, we're just waiting for the technology to be perfected so that we can take it to the next level.
+
+The
+
+WITH repetition_penalty=2.0:
+The future of artificial intelligence is up in the air, and it may not be as interesting or useful to us humans. But we're going down a path where our ability for thinking about things could become less important than ever before."
+ (Photo:
+
+======================================================================
+4. Very low and very high temperature (top_k=50, top_p=0.95, seed 1)
+======================================================================
+temperature = 0.1
+The future of artificial intelligence is uncertain. But the future of artificial intelligence is not.
+
+The future of artificial intelligence is not.
+
+The future of artificial intelligence is not.
+
+The future of artificial intelligence is not.
+
+The
+----------------------------------------
+temperature = 2.0
+The future of artificial intelligence is up in the air again in 2014 as Google unveils its new platform called MachineStory-AI called Watson from the Stanford Institute for Artificial Intelligence (SetBorg). For IBM and for everyone trying to get their heads in
+----------------------------------------
+
+======================================================================
+5. Beam search, num_beams=5
+======================================================================
+The future of artificial intelligence is in the hands of the next generation of scientists and engineers.
+
+The future of artificial intelligence is in the hands of the next generation of scientists and engineers.
+
+The future of artificial intelligence is in the hands of
+
+======================================================================
+6. Beam search timing
+======================================================================
+greedy         : 1.14 s
+num_beams =  5 : 1.93 s
+num_beams = 10 : 2.69 s
+num_beams = 20 : 3.17 s
